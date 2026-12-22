@@ -11,7 +11,7 @@ I post-train small language models on Macs with 8 and 16 GB of memory, and I bui
 
 - **[relay-voice-lab](https://github.com/TheOneWhoBurns/relay-voice-lab)**: a browser voice agent that turns a conversation into a confirmed appointment. An agent decides what to address next and a speech model does the talking. The server validates the agent's action claims, and a booking needs checked availability and explicit confirmation.
 - **[in-loop](https://github.com/TheOneWhoBurns/in-loop)**: a newsletter agent whose only interface is email. You email it your interests; it researches them daily and sends a weekly issue.
-- **[aws-serverless-agents](https://github.com/TheOneWhoBurns/aws-serverless-agents)**: a WhatsApp booking agent on AWS Bedrock AgentCore, with the booking API exposed to the agent as MCP tools.
+- **[whatsapp-booking-agent](https://github.com/TheOneWhoBurns/whatsapp-booking-agent)**: a WhatsApp booking agent on AWS Bedrock AgentCore, with the booking API exposed to the agent as MCP tools.
 - **[Chess-LLM-Tutor](https://github.com/TheOneWhoBurns/Chess-LLM-Tutor)**: my bachelor's thesis. Play a human-like Maia engine and get coaching from Claude grounded in the board state.
 
 **Evaluation and security**
